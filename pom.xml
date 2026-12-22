@@ -22,23 +22,23 @@
     <spotify.fmt.version>2.21.1</spotify.fmt.version>
 
   </properties>
-  
+
   <dependencyManagement>
-		<dependencies>
-		  <!-- Override transitive Jackson 3 version used by spring boot to resolve critical sec vuln-->
+    <dependencies>
+      <!-- Override transitive Jackson 3 version used by spring boot to resolve critical sec vuln-->
       <dependency>
         <groupId>tools.jackson.core</groupId>
-      	<artifactId>jackson-databind</artifactId>
-      	<version>3.1.8</version>
+        <artifactId>jackson-databind</artifactId>
+        <version>3.1.8</version>
       </dependency>
       <!-- Override transitive Jackson 2 version used by okta to resolve critical sec vuln-->
       <dependency>
-      	<groupId>com.fasterxml.jackson.core</groupId>
-      	<artifactId>jackson-databind</artifactId>
-      	<version>2.21.8</version>
+        <groupId>com.fasterxml.jackson.core</groupId>
+        <artifactId>jackson-databind</artifactId>
+        <version>2.21.8</version>
       </dependency>
-		</dependencies>
-	</dependencyManagement>
+    </dependencies>
+  </dependencyManagement>
 
   <dependencies>
     <dependency>
@@ -235,7 +235,7 @@
     <dependency>
       <groupId>gov.cms.madie</groupId>
       <artifactId>madie-translator-commons</artifactId>
-      <version>3.12.6</version>
+      <version>3.13.0</version>
     </dependency>
 
     <dependency>
